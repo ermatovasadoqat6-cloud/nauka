@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Химические реакции в домашних условиях</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background: linear-gradient(120deg, #e4f2ff, #ffffff);
+        }
+
+        header {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 40px;
+            font-size: 32px;
+        }
+
+        nav {
+            background: #0066cc;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background: #004aad;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #004aad;
+            margin-bottom: 10px;
+            font-size: 30px;
+        }
+
+        button {
+            background: #004aad;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .exp {
+            display: none;
+            margin-top: 15px;
+            line-height: 1.7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #ccc;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        footer {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* responsive */
+
+        @media(max-width:768px) {
+
+            header {
+                font-size: 24px;
+                padding: 25px;
+            }
+
+            nav a {
+                font-size: 14px;
+                padding: 10px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+
+        }
+
+        .video {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Химические реакции в домашних условиях
+    </header>
+
+    <nav>
+        <a href="#about">О химии</a>
+        <a href="#history">История</a>
+        <a href="#types">Виды реакций</a>
+        <a href="#experiments">Эксперименты</a>
+        <a href="#table">Таблица</a>
+        <a href="#facts">Факты</a>
+        <a href="#safety">Безопасность</a>
+        <a href="#end">Заключение</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="card" id="about">
+
+            <h2>Что такое химическая реакция?</h2>
+
+            <p>
+                Химическая реакция — это процесс превращения одних веществ в другие.
+                Во время реакции образуются новые вещества,
+                выделяется тепло, газ или меняется цвет.
+            </p>
+
+        </div>
+
+
+        <div class="card" id="history">
+
+            <h2>История химии</h2>
+
+            <p>
+                Химия как наука начала активно развиваться в XVII–XVIII веках.
+                Учёные изучали свойства веществ и их превращения.
+                Большой вклад в развитие химии внесли такие учёные,
+                как Ломоносов, Менделеев и Лавуазье.
+            </p>
+
+        </div>
+
+
+        <div class="card" id="types">
+
+            <h2>Виды химических реакций</h2>
+
+            <ul>
+
+                <li>Реакция соединения</li>
+                <li>Реакция разложения</li>
+                <li>Реакция замещения</li>
+                <li>Реакция обмена</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="card" id="experiments">
+
+            <h2>Эксперименты дома</h2>
+
+            <button onclick="showExp()">Показать эксперименты</button>
+
+            <div class="exp" id="exp">
+
+                1. Сода + уксус<br>
+                2. Йод + крахмал<br>
+                3. Газировка + мятная конфета<br>
+                4. Яйцо в уксусе<br>
+                5. Лимон + сода<br>
+                6. Сахар при нагревании<br>
+                7. Мел + уксус<br>
+                8. Картофель + йод<br>
+                9. Лёд + соль<br>
+                10. Соль + вода
+
+            </div>
+
+        </div>
+
+
+        <div class="card" id="table">
+
+            <h2>Таблица реакций</h2>
+
+            <table>
+
+                <tr>
+                    <th>Вещество 1</th>
+                    <th>Вещество 2</th>
+                    <th>Результат</th>
+                </tr>
+
+                <tr>
+                    <td>Сода</td>
+                    <td>Уксус</td>
+                    <td>Газ CO₂</td>
+                </tr>
+
+                <tr>
+                    <td>Йод</td>
+                    <td>Крахмал</td>
+                    <td>Синий цвет</td>
+                </tr>
+
+                <tr>
+                    <td>Железо</td>
+                    <td>Кислород</td>
+                    <td>Ржавчина</td>
+                </tr>
+
+                <tr>
+                    <td>Сахар</td>
+                    <td>Нагревание</td>
+                    <td>Карамель</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+
+        <div class="card" id="facts">
+
+            <h2>Интересные факты о химии</h2>
+
+            <ul>
+
+                <li>Вода состоит из водорода и кислорода.</li>
+
+                <li>Алмазы и графит состоят из одного элемента — углерода.</li>
+
+                <li>Химические реакции происходят каждую секунду вокруг нас.</li>
+
+                <li>Без химии невозможно производство лекарств.</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="card" id="safety">
+
+            <h2>Правила безопасности</h2>
+
+            <ul>
+
+                <li>Не пробовать химические вещества.</li>
+
+                <li>Использовать перчатки.</li>
+
+                <li>Проводить эксперименты осторожно.</li>
+
+                <li>Работать под наблюдением взрослых.</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="card" id="end">
+
+            <h2>Заключение</h2>
+
+            <p>
+                Химия — очень интересная наука. Простые эксперименты помогают
+                понять, как вещества взаимодействуют друг с другом.
+                Такие опыты можно проводить дома, соблюдая правила безопасности.
+            </p>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Учебный проект по химии • 2026
+    </footer>
+
+    <script>
+
+        function showExp() {
+
+            var x = document.getElementById("exp");
+
+            if (x.style.display === "block") {
+                x.style.display = "none";
+            } else {
+                x.style.display = "block";
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
